@@ -3,7 +3,7 @@
 This is the manual for Phonix, a language for modeling diachronic and
 synchronic phonological transformations.
 
-Phonix version 0.8.2
+Phonix version 0.9
 
 Copyright © 2009-2015 Jesse Bangs.
 
