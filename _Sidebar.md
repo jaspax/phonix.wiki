@@ -1,0 +1,15 @@
+**[Phonix manual](Home)**
+
+- [Quick Start Guide](Quick-Start-Guide)
+- [How To Use Phonix](How-To-Use-Phonix)
+- [The Phonix Language](The-Phonix-Language)
+  - [Features](Features)
+  - [Feature Matrices](Feature-Matrices)
+  - [Symbols](Symbols)
+  - [Rules](Rules)
+  - [Syllables](Syllables)
+  - [Imports](Imports)
+  - [Comments](Comments)
+  - [Strings](Strings)
+- [Examples](Examples)
+- [License](License)
