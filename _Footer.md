@@ -1,0 +1,1 @@
+This wiki is generated from [`doc/src`](https://github.com/jaspax/phonix/tree/master/doc/src) in the Phonix repository, and edits made here are overwritten. To change the manual, edit the files there and open a pull request.
