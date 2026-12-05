@@ -2,6 +2,7 @@
 
 - [Quick Start Guide](Quick-Start-Guide)
 - [How To Use Phonix](How-To-Use-Phonix)
+  - [Machine-Readable Output](Machine-Readable-Output)
 - [The Phonix Language](The-Phonix-Language)
   - [Features](Features)
   - [Feature Matrices](Feature-Matrices)
