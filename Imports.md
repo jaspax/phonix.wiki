@@ -281,9 +281,9 @@ symbol 6   [-cons +son +syll -fr +bk -hi +lo -str]
 # Open #
 
 symbol a   [-cons +son +syll -fr -bk -hi +lo +str]
-symbol &   [-cons +son +syll -fr -bk -hi +lo -ro +str]
+symbol &   [-cons +son +syll -fr -bk -hi +lo +ro +str]
 symbol A   [-cons +son +syll -fr +bk -hi +lo +str]
-symbol Q   [-cons +son +syll -fr +bk -hi +lo -ro +str]
+symbol Q   [-cons +son +syll -fr +bk -hi +lo +ro +str]
 
 ## Semivowels ##
 
@@ -512,9 +512,9 @@ symbol ɐ   [-cons +son +syll -fr +bk -hi +lo -str]
 # Open #
 
 symbol a   [-cons +son +syll -fr -bk -hi +lo +str]
-symbol ɶ   [-cons +son +syll -fr -bk -hi +lo -ro +str]
+symbol ɶ   [-cons +son +syll -fr -bk -hi +lo +ro +str]
 symbol ɑ   [-cons +son +syll -fr +bk -hi +lo +str]
-symbol ɒ   [-cons +son +syll -fr +bk -hi +lo -ro +str]
+symbol ɒ   [-cons +son +syll -fr +bk -hi +lo +ro +str]
 
 ## Semivowels ##
 
